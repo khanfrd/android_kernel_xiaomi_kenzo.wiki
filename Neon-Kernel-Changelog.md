@@ -1,3 +1,17 @@
+## NeonKernel 3.0 :
+> * New Camera Driver Supported
+> * Add Headphone/Mic gain
+> * Add Wake Gestures
+> * Overclocking CPU
+> * Tune ClusterPlug (One Little and Big Core will always on)
+> * Remove SysV IPC from kernel
+> * Enable Quick Charge
+> * Disable Some Modules
+> * No more Battery Percent Bug
+> * Optimize with -O3 Flag
+> * Disable Some devfreq governors
+> * Disable ext2 and ext3 and tracing support
+
 ## NeonKernel 2.0 :
 > * Added KCAL
 > * Added ClusterPlug
