@@ -1,3 +1,14 @@
+## NeonKernel 4.0 :
+> * Added MIUI MM Support
+> * Implement task's adj rbtree
+> * Add GPU input-boost feature
+> * Add exFat/NTFS Support
+> * Add backlight dimmer option
+> * Make sync on suspend optional
+> * Disable add_random
+> * Optimize task_sched_runtime() 
+
+
 ## NeonKernel 3.0 :
 > * New Camera Driver Supported
 > * Add Headphone/Mic gain
