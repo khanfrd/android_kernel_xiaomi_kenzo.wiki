@@ -1,3 +1,18 @@
+## NeonKernel 5.0 :
+> * Added [Santhosh M CM-14.0](http://forum.xda-developers.com/redmi-note-3/development/rom-cyanogenmod-14-0-xiaomi-redmi-note-3-t3459382) Rom Support
+> * End Support for MIUI Lollipop
+> * Disable ClusterPlug (for now)
+> * Batt 50% bug Fix
+> * Remove bcl-hotplug
+> * Adjust CPUFreq & Some patches
+> * MSM Performance: Make input boosting optional
+> * Memory utilities optimization
+> * Wake gestures: make horizontal sweep more sensitive
+> * block: disable entropy contributions for nonrot devices
+> * fs/buffer.c: increase the buffer-head per-CPU LRU size
+> * Misc changes
+
+
 ## NeonKernel 4.0 :
 > * Added MIUI MM Support
 > * Implement task's adj rbtree
