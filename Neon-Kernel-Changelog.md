@@ -1,5 +1,6 @@
 ## NeonKernel 6.0 :
 > * Rebase with LA.BR.1.3.6_rb1.8
+> * Add MSM Core Control
 > * proc: Remove verifiedbootstate flag from /proc/cmdline
 > * proc: much faster /proc/vmstat
 > * cpufreq: ondemand: Eliminate the deadband effect
