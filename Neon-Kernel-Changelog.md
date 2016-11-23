@@ -11,7 +11,7 @@
 > * random: entropy tweaks are all the rage nowadays
 > * Add frandom
 > * random: Backport driver from 4.1.31
-> * msm8956: Overclock big cluster to 2GHz
+> * msm8956: Overclock big cluster to 2GHz @AshishM94
 > * Makefile: Abyss Optimizations
 > * Makefile: use ld.bfd
 > * arm64: kill off the libgcc dependency
