@@ -1,20 +1,22 @@
-## NeonKernel 5.0 :
-* > Rebase with LA.BR.1.3.6_rb1.8
-* > proc: Remove verifiedbootstate flag from /proc/cmdline
-* > proc: much faster /proc/vmstat
-* > cpufreq: ondemand: Eliminate the deadband effect
-* > drivers: cpufreq: add blu_active governor
-* > kgsl: convert some workqueues to use kthreads
-* > mdss: move to a kthread for vsync_retire_work_handler
-* > crypto: add lz4 Cryptographic API
-* > lz4 zram compression
-* > random: entropy tweaks are all the rage nowadays
-* > Add frandom
-* > random: Backport driver from 4.1.31
-* > msm8956: Overclock big cluster to 2GHz
-* > Makefile: Abyss Optimizations
-* > Makefile: use ld.bfd
-* > arm64: kill off the libgcc dependency
+## NeonKernel 6.0 :
+> * Rebase with LA.BR.1.3.6_rb1.8
+> * proc: Remove verifiedbootstate flag from /proc/cmdline
+> * proc: much faster /proc/vmstat
+> * cpufreq: ondemand: Eliminate the deadband effect
+> * drivers: cpufreq: add blu_active governor
+> * kgsl: convert some workqueues to use kthreads
+> * mdss: move to a kthread for vsync_retire_work_handler
+> * crypto: add lz4 Cryptographic API
+> * lz4 zram compression
+> * random: entropy tweaks are all the rage nowadays
+> * Add frandom
+> * random: Backport driver from 4.1.31
+> * msm8956: Overclock big cluster to 2GHz
+> * Makefile: Abyss Optimizations
+> * Makefile: use ld.bfd
+> * arm64: kill off the libgcc dependency
+> * Now using Custom installation script @engstk
+> * Revert lots of changes
 
 ## NeonKernel 5.0 :
 > * Added [Santhosh M CM-14.0](http://forum.xda-developers.com/redmi-note-3/development/rom-cyanogenmod-14-0-xiaomi-redmi-note-3-t3459382) Rom Support
