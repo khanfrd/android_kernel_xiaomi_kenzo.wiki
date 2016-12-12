@@ -1,4 +1,4 @@
-## NeonKernel 6.0 :
+## NeonKernel 7.0 :
 > * PM / sleep: unregister wakeup source when disabling device wakeup
 > * PM / Runtime: Fix error path for prepare
 > * Add state notifier driver
