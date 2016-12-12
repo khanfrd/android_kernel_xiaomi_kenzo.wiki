@@ -1,4 +1,12 @@
 ## NeonKernel 6.0 :
+> * PM / sleep: unregister wakeup source when disabling device wakeup
+> * PM / Runtime: Fix error path for prepare
+> * Add state notifier driver
+> * Add AutoSMP hotplug driver and Tune a bit
+> * Add Impulse governor and Tune a bit
+> * Enable TTL target
+
+## NeonKernel 6.0 :
 > * Rebase with LA.BR.1.3.6_rb1.8
 > * Add MSM Core Control
 > * proc: Remove verifiedbootstate flag from /proc/cmdline
