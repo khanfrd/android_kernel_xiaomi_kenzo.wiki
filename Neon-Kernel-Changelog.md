@@ -1,3 +1,27 @@
+## NeonKernel 9.0 :
+> * Compile with GCC 6.x (Nougat)
+> * Merge with LA.BR.1.3.6_rb1.11
+> * Add Boeffla Sound Control (Headphone and Mic gain)
+> * Add Relaxed Atomic Read
+> * Add FQ/HHF/PIE Packet Scheduling Algorithm
+> * Enable TCP Congestion Control
+> * Add cm-13 and based rom support
+> * Add Goodix support
+> * Miui MM support is back again
+> * Disable Some Spam
+> * tcp_output: set initial TCP window size to 64K (speed improvement)
+
+## NeonKernel 8.0 :
+> * Initial release for Nougat i.e cm-14.x and based rom
+> * based on official cm-14.x source now
+> * Top of v7 changes:
+> * Disbale core control and enable autosmp hotplug
+> * mdss: LiveDisplay to kcal interface
+> * fsync update
+> * cpuidle: don't disable cpuidle when entering suspend
+> * Revert overlocking and abyss optimization
+> * End of support for MIUI MM
+
 ## NeonKernel 7.0 :
 > * PM / sleep: unregister wakeup source when disabling device wakeup
 > * PM / Runtime: Fix error path for prepare
